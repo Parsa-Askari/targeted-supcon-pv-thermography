@@ -1,0 +1,17 @@
+torch==2.11.0
+torchvision==0.26.0
+kornia==0.8.3
+numpy==2.4.4
+pandas==3.0.2
+scipy==1.17.1
+scikit-learn==1.8.0
+imbalanced-learn==0.14.2
+pillow==12.2.0
+matplotlib==3.10.9
+seaborn==0.13.2
+plotly==6.7.0
+ipython==9.13.0
+ipykernel==7.2.0
+ipywidgets==8.1.8
+nbformat==5.10.4
+tqdm==4.67.3
