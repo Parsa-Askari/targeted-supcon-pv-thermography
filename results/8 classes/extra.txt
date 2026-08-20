@@ -1,0 +1,1 @@
+supcon with lr 0.01 and no sc and return best no warmup 
