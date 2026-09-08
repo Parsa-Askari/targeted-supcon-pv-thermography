@@ -128,4 +128,8 @@ projections. `logs/` holds the raw unprocessed output.
 
 ## Licence
 
-TBD
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+
+The InfraredSolarModules dataset is not redistributed here. It is released
+separately by RaptorMaps under the MIT License and is retrieved by the setup
+script from its original source.
