@@ -1,5 +1,8 @@
 # Targeted Supervised Contrastive Learning for Fault Diagnosis in Infrared Imaging of Photovoltaic Modules
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22661384.svg)](https://doi.org/10.5281/zenodo.22661384)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Code, data splits and training logs for the paper *Targeted Supervised Contrastive
 Learning for Fault Diagnosis in Infrared Imaging of Photovoltaic Modules* by
 Hadi Farahani, Kourosh Parand and Parsa Askari (Shahid Beheshti University).
@@ -14,9 +17,10 @@ nominal ones, a ratio of roughly 57:1.
 | Task | Classes | Macro-F1 | Accuracy |
 |------|---------|----------|----------|
 | Task 1 — fault typing | 8 (faults only) | 83.49% | 84.83% |
-| Task 2 — typing with nominal | 9 (faults + No-Anomaly) | 81.70% | 79.44% (balanced) |
+| Task 2 — typing with nominal | 9 (faults + No-Anomaly) | 81.70% | 79.49% (balanced) |
 
-The published CNN baseline on Task 1 reaches 78.85% macro-F1.
+The published CNN baseline on Task 1 reaches 78.85% accuracy, under five-fold
+cross-validation against our single stratified hold-out.
 
 ## Repository layout
 
@@ -52,8 +56,15 @@ git clone https://github.com/RaptorMaps/InfraredSolarModules.git \
   dataset/infrared_solar_modules
 ```
 
-It contains 20,000 grayscale 40×24 crops across 12 classes. The paper uses 11 of
-them; Task 1 drops the nominal class and Task 2 restores it.
+It contains around 20,000 crops of 24 × 40 pixels (height × width) across 12
+classes; the per-class counts distributed with it sum to 20,006. The images are
+distributed as rendered false-colour PNGs and are used directly as three-channel
+input, since the colour map is a fixed, invertible function of apparent
+temperature.
+
+The paper uses nine of the twelve classes. *Cracking*, *Vegetation* and *Soiling*
+are excluded throughout, following the protocol of Fonseca Alves et al.; Task 1
+uses the remaining eight fault classes and Task 2 adds *No-Anomaly*.
 
 `dataset/partitions/` holds the exact split indices used in the paper, so results
 can be reproduced without re-running the split. The division is 72/8/20 —
@@ -125,6 +136,23 @@ projections. `logs/` holds the raw unprocessed output.
   year    = {TBD}
 }
 ```
+
+The archived release of this repository:
+
+```bibtex
+@software{farahani_targeted_supcon_pv_code,
+  title     = {Targeted supervised contrastive learning for PV infrared fault
+               diagnosis: code and split indices},
+  author    = {Farahani, Hadi and Parand, Kourosh and Askari, Parsa},
+  publisher = {Zenodo},
+  year      = {2026},
+  doi       = {10.5281/zenodo.22661384},
+  url       = {https://doi.org/10.5281/zenodo.22661384}
+}
+```
+
+The DOI above resolves to the latest release; v1.0.0 is the version used for the
+reported results.
 
 ## Licence
 
