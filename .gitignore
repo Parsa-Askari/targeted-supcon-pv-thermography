@@ -3,4 +3,6 @@ __pycache__/
 *.pyc
 .venv/
 dataset/infrared_solar_modules/
+dataset/plots
 *.pth
+generation.ipynb

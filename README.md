@@ -131,7 +131,7 @@ projections. `logs/` holds the raw unprocessed output.
 @article{farahani_targeted_supcon_pv,
   title   = {Targeted Supervised Contrastive Learning for Fault Diagnosis in
              Infrared Imaging of Photovoltaic Modules},
-  author  = {Farahani, Hadi and Parand, Kourosh and Askari, Parsa},
+  author  = {Farahani, Hadi and Askari, Parsa},
   journal = {TBD},
   year    = {TBD}
 }
@@ -143,7 +143,7 @@ The archived release of this repository:
 @software{farahani_targeted_supcon_pv_code,
   title     = {Targeted supervised contrastive learning for PV infrared fault
                diagnosis: code and split indices},
-  author    = {Farahani, Hadi and Parand, Kourosh and Askari, Parsa},
+  author    = {Farahani, Hadi and Askari, Parsa},
   publisher = {Zenodo},
   year      = {2026},
   doi       = {10.5281/zenodo.22661384},
